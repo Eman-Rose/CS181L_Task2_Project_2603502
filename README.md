@@ -1,4 +1,4 @@
-# CLI Calculator (CS 181L - Lab 11 Task 2)
+# CLI Calculator 
 
 A simple command-line calculator written in Python to demonstrate local Git branching, merging, and remote synchronization with GitHub.
 
