@@ -61,7 +61,7 @@ Commit changes:
 
 Connect GitHub repository:
 
-    git remote add origin  https://eman-rose.github.io/CS181L_Task2_Project_2603502/
+    git remote add origin  https://github.com/Eman-Rose/CS181L_Task2_Project_2603502.git
 
 Push project:
 
